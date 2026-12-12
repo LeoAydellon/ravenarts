@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Raven Arts | Ravenart Ministries</title>
+<meta name="description" content="Raven Arts (Ravenart Ministries) — a Christian animation ministry equipping artists to express the glory of God through animated films, comics, puppetry and mentorship across India, Hawaii, Arizona and Mexico.">
+<meta property="og:title" content="Raven Arts — Ravenart Ministries">
+<meta property="og:description" content="A Christian animation ministry using art and storytelling to share the love of Jesus.">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/img0.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#1b2430; --slate:#4a5a6a; --muted:#6b7a89;
+    --mist:#eef3f6; --mist2:#e2ecf1; --paper:#ffffff;
+    --accent:#c0552f; --accent-dark:#9f441f; --line:#d9e3e9;
+    --maxw:1120px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:Inter,system-ui,Arial,sans-serif;color:var(--ink);background:var(--paper);line-height:1.65;-webkit-font-smoothing:antialiased}
+  h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.12;margin:0 0 .4em;font-weight:600}
+  h1{font-size:clamp(2.1rem,6vw,3.7rem)}
+  h2{font-size:clamp(1.6rem,4vw,2.5rem)}
+  h3{font-size:1.2rem}
+  p{margin:0 0 1rem}
+  a{color:var(--accent-dark)}
+  img{max-width:100%;display:block}
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 20px}
+  section{padding:clamp(48px,8vw,92px) 0}
+  .eyebrow{text-transform:uppercase;letter-spacing:.18em;font-size:.78rem;font-weight:700;color:var(--accent);margin:0 0 .8rem}
+  .lead{font-size:1.12rem;color:var(--slate)}
+
+  /* nav */
+  header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  .nav{display:flex;align-items:center;gap:16px;padding:10px 20px;max-width:var(--maxw);margin:0 auto}
+  .brand{display:flex;align-items:center;gap:10px;font-family:Fraunces,serif;font-weight:700;font-size:1.15rem;color:var(--ink);text-decoration:none;margin-right:auto}
+  .brand img{width:42px;height:42px;border-radius:50%;object-fit:cover;background:#dfe9ee}
+  .nav a.link{display:none;color:var(--slate);text-decoration:none;font-weight:500;font-size:.95rem}
+  .nav a.link:hover{color:var(--accent-dark)}
+  .btn{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;font-weight:700;padding:12px 22px;border-radius:9px;border:0;cursor:pointer;font-size:1rem;letter-spacing:.2px;transition:background .15s,transform .15s}
+  .btn:hover{background:var(--accent-dark);transform:translateY(-1px)}
+  .btn.small{padding:9px 16px;font-size:.9rem}
+  .btn.ghost{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.75)}
+  .btn.ghost:hover{background:rgba(255,255,255,.12)}
+  @media(min-width:860px){.nav a.link{display:inline}}
+
+  /* hero */
+  .hero{position:relative;color:#fff;text-align:center;background:#11191f}
+  .hero .bg{position:absolute;inset:0;background:center/cover no-repeat url('assets/img1.jpg');filter:saturate(1.02)}
+  .hero .scrim{position:absolute;inset:0;background:linear-gradient(180deg,rgba(17,25,31,.55),rgba(17,25,31,.78))}
+  .hero .inner{position:relative;max-width:820px;margin:0 auto;padding:clamp(70px,13vw,140px) 20px}
+  .hero h1{color:#fff;margin-bottom:.25em}
+  .hero .tag{font-size:clamp(1.05rem,2.6vw,1.35rem);color:#eef3f6;max-width:640px;margin:0 auto 1.8rem}
+  .hero .cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+
+  .grid{display:grid;gap:26px}
+  @media(min-width:800px){.split{grid-template-columns:1.05fr .95fr;align-items:center}}
+  .rounded{border-radius:16px;box-shadow:0 14px 40px rgba(27,36,48,.14);width:100%;object-fit:cover}
+  .mist{background:var(--mist)}
+  .cards{display:grid;gap:20px;grid-template-columns:1fr}
+  @media(min-width:720px){.cards{grid-template-columns:repeat(3,1fr)}}
+  .card{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:24px}
+  .card h3{color:var(--accent-dark)}
+  .gallery{display:grid;gap:14px;grid-template-columns:repeat(2,1fr);margin-top:30px}
+  @media(min-width:720px){.gallery{grid-template-columns:repeat(4,1fr)}}
+  .gallery img{border-radius:12px;height:100%;aspect-ratio:1/1;object-fit:cover;width:100%}
+
+  /* give */
+  .give{background:linear-gradient(160deg,#1b2430,#243444);color:#fff;text-align:center}
+  .give h2{color:#fff}
+  .give p{color:#dfe8ef;max-width:720px;margin-left:auto;margin-right:auto}
+  .memo{font-size:.95rem;color:#b9c6d2;margin-top:14px}
+  .give .btn{font-size:1.15rem;padding:16px 36px;margin-top:10px}
+
+  /* contact */
+  .contact{text-align:center}
+  .contact .email{font-family:Fraunces,serif;font-size:clamp(1.2rem,3vw,1.7rem);color:var(--accent-dark);text-decoration:none;font-weight:600}
+  footer{background:var(--ink);color:#aeb9c4;text-align:center;padding:34px 20px;font-size:.9rem}
+  footer img{width:54px;height:54px;border-radius:50%;object-fit:cover;margin:0 auto 12px}
+  footer a{color:#dfe8ef}
+</style>
+</head>
+<body>
+
+<header>
+  <nav class="nav">
+    <a class="brand" href="#top"><img src="assets/img0.jpg" alt="Raven Art Ministries logo">Raven Arts</a>
+    <a class="link" href="#about">About</a>
+    <a class="link" href="#outreach">Outreach</a>
+    <a class="link" href="#join">Join</a>
+    <a class="link" href="#contact">Contact</a>
+    <a class="btn small" href="#give">Give</a>
+  </nav>
+</header>
+
+<a id="top"></a>
+<section class="hero" style="padding:0">
+  <div class="bg" role="img" aria-label="The Raven Arts team of artists"></div>
+  <div class="scrim"></div>
+  <div class="inner">
+    <h1>Raven Arts</h1>
+    <p class="tag">Ravenart Ministries — art is a powerful tool to express the glory of God and His love for humankind. For over a decade we have equipped artists in India, Hawaii, Arizona and Mexico to use their God-given talents to make Him known.</p>
+    <div class="cta">
+      <a class="btn" href="#give">❤&nbsp; Give to Raven Arts</a>
+      <a class="btn ghost" href="#about">Learn more</a>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap grid split">
+    <div>
+      <p class="eyebrow">About</p>
+      <h2>Animation, art, storytelling &amp; more</h2>
+      <p class="lead">Welcome to Ravenarts Ministries, a visionary hub dedicated to producing high-quality, Christian-oriented animated content. Our journey began in the heart of Bangalore, India, where our commitment to animation ministry bloomed over a decade — and today we are extending our impact across borders.</p>
+      <p><strong>Our mission.</strong> We believe in the transformative power of storytelling. We create captivating animated series that echo the love of Jesus — wholesome, family-oriented content reminiscent of beloved classics — crafting narratives that openly express our faith and values.</p>
+      <p><strong>Empowering creativity.</strong> With accessible animation software, our students and staff can now harness industry-standard tools at a fraction of the cost, empowering aspiring artists to produce professional work.</p>
+      <p><strong>Global impact.</strong> From our established roots in India, we are venturing into Mexico — partnering with local churches and communities to share our creative expertise and spread the message of hope and faith.</p>
+    </div>
+    <div><img class="rounded" src="assets/img6.jpg" alt="Raven Arts ministry"></div>
+  </div>
+</section>
+
+<section id="outreach" class="mist">
+  <div class="wrap">
+    <p class="eyebrow">Community Outreach</p>
+    <h2>Spreading God’s love through creative mediums</h2>
+    <p class="lead" style="max-width:760px">Through a diverse array of creative mediums — animated films, comic books, puppets and more — we craft engaging, impactful content that resonates with audiences of all ages.</p>
+    <div class="cards">
+      <div class="card"><h3>Animated Films</h3><p>Vibrant canvases where compelling stories of faith, hope and compassion come to life — each frame crafted to communicate timeless messages and invite viewers on an enchanting journey.</p></div>
+      <div class="card"><h3>Comic Books</h3><p>Colorful pages that captivate imaginations and touch hearts, making the stories of the Bible accessible and relatable through vibrant illustration and storytelling.</p></div>
+      <div class="card"><h3>Puppetry &amp; More</h3><p>Live performances and interactive experiences that bring biblical narratives and moral lessons to life in a dynamic, immersive way.</p></div>
+    </div>
+    <p style="margin-top:30px;max-width:820px"><strong>Empowering through art and animation.</strong> Through partnerships with local school districts in Arizona, India, and our expansion into Mexico, we’ve established transformative mentorship programs — nurturing creativity among young learners and the next generation of artists and storytellers, intertwining the power of storytelling with Christian values.</p>
+    <div class="gallery">
+      <img src="assets/img2.jpeg" alt="Raven Arts community outreach" loading="lazy">
+      <img src="assets/img8.jpg" alt="Raven Arts animation mentorship" loading="lazy">
+      <img src="assets/img3.jpeg" alt="Raven Arts students" loading="lazy">
+      <img src="assets/img5.jpeg" alt="Raven Arts creative community" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<section id="join">
+  <div class="wrap grid split">
+    <div><img class="rounded" src="assets/img4.jpg" alt="Join the Raven Arts team"></div>
+    <div>
+      <p class="eyebrow">Join Our Team</p>
+      <h2>Ignite your passion for ministry &amp; creativity</h2>
+      <p class="lead">Are you passionate about merging your artistic talents with a calling to impact lives for Christ? We offer opportunities for skilled mentors, teachers and production artists — working remotely or on-location.</p>
+      <p><strong>Mentors &amp; teachers.</strong> Share your experience in animation, storytelling or teaching to shape and nurture the next generation of artists.</p>
+      <p><strong>Production artists.</strong> Contribute to the development and execution of our projects — animation, illustration, puppetry and more.</p>
+      <p><a class="btn small" href="mailto:Leo@studiobeltran.com?subject=Joining%20the%20Raven%20Arts%20team">Get in touch about joining</a></p>
+    </div>
+  </div>
+</section>
+
+<section id="give" class="give">
+  <div class="wrap">
+    <p class="eyebrow" style="color:#e9a68c">Support Our Vision</p>
+    <h2>Empower quality animation that shares the love of God</h2>
+    <p>Producing impactful animated content demands resources, and your support directly funds the tools, software and talent behind animations that convey timeless messages of hope, love and faith. No matter the size, your generosity fuels our ability to keep creating — and makes you a valued partner in our mission.</p>
+    <a class="btn" href="https://tithe.ly/give_new/www/#/tithely/give-one-time/1334693" target="_blank" rel="noopener">❤&nbsp; Give to Raven Arts</a>
+    <p class="memo">Please write <strong>Raven Arts Beltran Ministry</strong> in the donation memo.</p>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="wrap">
+    <p class="eyebrow">Contact</p>
+    <h2>We’d love to hear from you</h2>
+    <p class="lead" style="max-width:640px;margin-left:auto;margin-right:auto">Whether you have questions, want to join our team, or are interested in supporting our creative mission — reach out. Your voice matters.</p>
+    <p style="margin:22px 0"><a class="btn" href="mailto:Leo@studiobeltran.com?subject=Raven%20Arts%20inquiry">✉&nbsp; Email Raven Arts</a></p>
+    <p><a class="email" href="mailto:Leo@studiobeltran.com">Leo@studiobeltran.com</a></p>
+  </div>
+</section>
+
+<footer>
+  <img src="assets/img0.jpg" alt="Raven Art Ministries">
+  <p>Raven Arts · Ravenart Ministries<br>
+  <a href="mailto:Leo@studiobeltran.com">Leo@studiobeltran.com</a></p>
+  <p style="margin-top:10px;color:#8794a1">© Ravenart Ministries</p>
+</footer>
+
+</body>
+</html>
